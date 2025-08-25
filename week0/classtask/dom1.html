@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>My test page</title>
+  </head>
+  <body>
+    <span>Hello, world!</span>
+  </body>
+  <script>
+    function genDivs() {
+      for (let i = 0; i < 3; i++) {
+        const newDiv = document.createElement("div");
+        newDiv.textContent = "New Div";
+        document.body.appendChild(newDiv);
+      }
+    }
+
+    function delDivs(){
+        const divs = document.querySelectorAll("div");
+        divs.forEach(div => div.remove());
+    }
+  </script>
+
+  <button onclick="genDivs()">Generate 3 Divs</button>
+  <button onclick="delDivs()">Delete all Divs</button>
+</html>
